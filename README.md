@@ -1,16 +1,44 @@
-# React + Vite
+Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This is the frontend part of the Osumare project. It is a landing page built with React and Vite. The page covers services, features, testimonials, frequently asked questions, and a contact form.
 
-Currently, two official plugins are available:
+It uses Tailwind CSS for styling and some React icon libraries for icons.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Getting started
 
-## React Compiler
+Make sure Node.js is installed on your system. Then open this folder in your terminal and install the packages by running:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm install
 
-## Expanding the Oxlint configuration
+To start the local development server, run:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+npm run dev
+
+After that, open the local address shown in the terminal. Usually it will be something like http://localhost:5173.
+
+Other useful commands
+
+npm run build
+
+This creates a production build in the dist folder.
+
+npm run lint
+
+This checks the code for common linting issues.
+
+npm run preview
+
+This lets you preview the production build locally.
+
+Project structure
+
+The main source code is inside the src folder. App.jsx brings together all the page sections. The components folder contains the layout and page section components, data contains reusable content, and styles contains the styling files.
+
+Main technologies
+
+React
+Vite
+Tailwind CSS
+Lucide React
+React Icons
+Oxlint
